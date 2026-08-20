@@ -1,0 +1,6 @@
+{
+  "name": "Pulse",
+  "description": "A modern hybrid messaging platform combining Telegram speed, broadcast channels & digital gifts with Discord servers, voice channels & role hierarchies.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
